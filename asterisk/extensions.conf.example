@@ -1,0 +1,17 @@
+[general]
+static=yes
+writeprotect=no
+clearglobalvars=no
+
+[globals]
+
+; Minimal dialplan used by backend originate flow.
+; Backend sets Context=octopus-ai, Exten=s, Priority=1 by default.
+[octopus-ai]
+exten => s,1,NoOp(Octopus AI test call; session=${OCTOPUS_SESSION_ID}; lead=${OCTOPUS_LEAD_PHONE})
+ same => n,Answer()
+ same => n,Set(CHANNEL(language)=cs)
+ ; Simple audible confirmation for first end-to-end test.
+ same => n,Playback(demo-echotest)
+ same => n,Wait(1)
+ same => n,Hangup()

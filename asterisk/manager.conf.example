@@ -1,0 +1,15 @@
+[general]
+enabled = yes
+webenabled = no
+port = 5038
+bindaddr = 0.0.0.0
+
+[octopus]
+secret = change-this-strong-password
+; AMI privileges needed for originate.
+read = system,call,log,verbose,command,agent,user
+write = system,call,log,verbose,command,agent,user,originate
+
+; Restrict AMI access to backend host.
+permit = 127.0.0.1/255.255.255.255
+; permit = 192.168.1.0/255.255.255.0

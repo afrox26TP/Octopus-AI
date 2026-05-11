@@ -1,0 +1,108 @@
+:root {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #11203a;
+  background: linear-gradient(135deg, #f8fafc, #e3ecff);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 1.5rem;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.layout {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #d9e2f2;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+.stack {
+  display: grid;
+  gap: 0.6rem;
+}
+
+input,
+textarea,
+button {
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid #c5d0e8;
+  padding: 0.65rem 0.8rem;
+  font-size: 0.95rem;
+}
+
+button {
+  background: #154fbe;
+  color: white;
+  border: 0;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.chat-box {
+  max-height: 380px;
+  overflow: auto;
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.bubble {
+  border-radius: 10px;
+  padding: 0.6rem;
+}
+
+.bubble.user {
+  background: #dbe9ff;
+}
+
+.bubble.assistant {
+  background: #f2f5fb;
+}
+
+.result {
+  margin-top: 0.8rem;
+  color: #293b5b;
+  min-height: 2rem;
+}
+
+.inline-actions {
+  display: flex;
+  gap: 0.6rem;
+  margin-top: 0.7rem;
+  flex-wrap: wrap;
+}
+
+.inline-actions button {
+  width: auto;
+  min-width: 170px;
+}
+
+.status-line {
+  margin: 0.6rem 0 0;
+  color: #243857;
+  font-size: 0.92rem;
+}
